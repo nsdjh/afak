@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إضافة أو حذف المنتجات</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      background-color: #f8f8f8;
+    }
+    h1, h2 {
+      margin-bottom: 20px;
+    }
+    input, select, button {
+      padding: 10px;
+      margin: 5px;
+      display: block;
+      width: 300px;
+    }
+    .product {
+      background: white;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+    .product button {
+      background: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+      padding: 5px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>إضافة منتج جديد</h1>
+
+  <input type="text" id="productName" placeholder="اسم المنتج">
+  <input type="text" id="productPrice" placeholder="السعر">
+  <input type="text" id="productLocation" placeholder="المكان">
+  <select id="productStatus">
+    <option value="متوفر">متوفر</option>
+    <option value="غير متوفر">غير متوفر</option>
+  </select>
+  <button onclick="addProduct()">➕ إضافة</button>
+
+  <h2>قائمة المنتجات</h2>
+  <div id="productList"></div>
+
+  <script src="products.js"></script>
+</body>
+</html>
